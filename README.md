@@ -87,11 +87,4 @@ Aplikasi ini menggunakan **Firebase (Firestore + Authentication)** sebagai backe
 - **Cloud Firestore** (realtime database berbasis REST/gRPC API) → menyimpan & mengambil data
   mahasiswa, jadwal kuliah, KRS, dan nilai secara real-time menggunakan `StreamBuilder`
 
-## Catatan Pengumpulan Tugas
 
-Sesuai ketentuan soal UAS, jangan lupa siapkan juga:
-- Screenshot tampilan aplikasi (tiap halaman)
-- Link repository GitHub (push project ini ke GitHub, lalu share link-nya)
-- Laporan singkat (judul, tujuan, API yang digunakan, fitur, screenshot, kesimpulan)
-
-Kalau butuh dibuatin draft laporannya dalam Word (.docx), tinggal bilang aja ya.
